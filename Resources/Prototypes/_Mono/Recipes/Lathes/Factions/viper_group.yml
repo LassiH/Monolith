@@ -73,3 +73,24 @@
   parent: BaseGoldCircuitboardRecipe
   id: VGTechfabMachineCircuitboard
   result: VGTechfabMachineCircuitboard
+
+- type: latheRecipe
+  parent: MonoHardsuitT2Recipe
+  id: VGBoardingShield
+  result: VGBoardingShield
+  materials:
+    Steel: 1500
+    Plasteel: 3000
+    Durathread: 500
+    UraniumFissile: 100
+
+- type: latheRecipe
+  parent: MonoHardsuitT2Recipe
+  id: VGEnergySword
+  result: VGEnergySword
+  materials:
+    Steel: 1000
+    Plasma: 2000
+    Gold: 500
+    Silver: 500
+    UraniumFissile: 100

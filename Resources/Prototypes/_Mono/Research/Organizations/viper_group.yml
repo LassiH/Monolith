@@ -75,3 +75,18 @@
   - ViperGroupShipyardAdvanced
   - UniversalMaterialResearchT3
   position: 9, -16
+
+- type: technology
+  id: ViperGroupBoarding
+  name: research-technology-viper-group-boarding
+  entityIcon: VGBoardingShield
+  discipline: ViperGroup
+  tier: 2
+  cost: 20000
+  recipeUnlocks:
+  - VGBoardingShield
+  - VGEnergySword
+  technologyPrerequisites:
+  - ViperGroupApparel
+  - UniversalMaterialResearchT2
+  position: 6, -16

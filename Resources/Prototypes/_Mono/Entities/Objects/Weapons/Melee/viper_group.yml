@@ -1,0 +1,47 @@
+- type: entity
+  parent: [BaseMeleeWeaponEnergy, BaseFactionGearViper]
+  id: VGEnergySword
+  name: vg energy sword
+  description: A loud energy sword modified in house by the viper group.
+  components:
+  - type: EnergySword
+    activatedColor: "#FF0000"
+    colorOptions: []
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/e_sword.rsi
+    layers:
+    - state: e_sword
+    - state: e_sword_blade
+      visible: false
+      shader: unshaded
+      map: [ "blade" ]
+  - type: Item
+    sprite: Objects/Weapons/Melee/e_sword-inhands.rsi
+  - type: ToggleableVisuals
+    inhandVisuals:
+      left:
+      - state: inhand-left-blade
+        shader: unshaded
+      right:
+      - state: inhand-right-blade
+        shader: unshaded
+  - type: Tag
+    tags:
+    - EnergySword
+  - type: Reflect
+    reflectProb: 0.5
+    reflects:
+    - Energy
+  - type: MeleeWeapon
+    heavyStaminaCost: 2.5
+    wideAnimationRotation: -135
+    attackRate: 1.2
+    damage:
+      types:
+        Blunt: 4.5
+  - type: ItemToggleMeleeWeapon
+    activatedDamage:
+      types:
+        Slash: 50
+        Heat: 20
+        Structural: 100

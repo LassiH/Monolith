@@ -1,0 +1,36 @@
+- type: entity
+  parent: [HardlightShield, BaseFactionGearViper]
+  id: VGBoardingShield
+  name: vg boarding shield
+  description: A surplus hardlight shield modified in house by the viper group.
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/e_shield.rsi
+    layers:
+    - state: eshield-icon
+    - state: eshield-on
+      color: "#B82121"
+      visible: false
+      shader: unshaded
+      map: [ "shield" ]
+  - type: Item
+    sprite: Objects/Weapons/Melee/e_shield.rsi
+  - type: PointLight
+    color: "#ff4d4d"
+  - type: ToggleableVisuals
+    inhandVisuals:
+      left:
+      - state: inhand-left-shield
+        shader: unshaded
+        color: "#B82121"
+      right:
+      - state: inhand-right-shield
+        shader: unshaded
+        color: "#B82121"
+  - type: Reflect
+    reflectProb: 0.15
+    reflects:
+    - Energy
+    - NonEnergy
+  - type: StaticPrice
+    price: 400

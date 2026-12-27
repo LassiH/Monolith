@@ -6,6 +6,7 @@ research-technology-viper-group-apparel = Viper Group Apparel
 # T2 VG
 research-technology-viper-group-basic = Viper Group Basic Hardsuits
 research-technology-viper-group-shipyard-adv = Viper Group LPC procurement
+research-technology-viper-group-boarding = Viper Group Boarding Gear
 
 # T3 VG
 research-technology-viper-group-heavy = Viper Group Heavy Hardsuits
